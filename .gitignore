@@ -1,0 +1,6 @@
+# Local design notes, reference captures and delivery archives
+/docs/
+.netlify/
+node_modules/
+.env
+.env.*
